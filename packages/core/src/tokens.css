@@ -1,16 +1,16 @@
 :root {
   color-scheme: light dark;
-  --tdk-font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
-  --tdk-font-mono: "IBM Plex Mono", ui-monospace, monospace;
-  --tdk-radius-sm: 0.375rem;
-  --tdk-radius-md: 0.75rem;
-  --tdk-radius-lg: 1.125rem;
-  --tdk-space-1: 0.25rem;
-  --tdk-space-2: 0.5rem;
-  --tdk-space-3: 0.75rem;
-  --tdk-space-4: 1rem;
-  --tdk-space-6: 1.5rem;
-  --tdk-space-8: 2rem;
-  --tdk-duration-fast: 120ms;
-  --tdk-duration-normal: 200ms;
+  --todoroki-font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+  --todoroki-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --todoroki-radius-sm: 0.375rem;
+  --todoroki-radius-md: 0.75rem;
+  --todoroki-radius-lg: 1.125rem;
+  --todoroki-space-1: 0.25rem;
+  --todoroki-space-2: 0.5rem;
+  --todoroki-space-3: 0.75rem;
+  --todoroki-space-4: 1rem;
+  --todoroki-space-6: 1.5rem;
+  --todoroki-space-8: 2rem;
+  --todoroki-duration-fast: 120ms;
+  --todoroki-duration-normal: 200ms;
 }

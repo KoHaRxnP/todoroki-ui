@@ -3,7 +3,7 @@
  * Keep this package free of framework and DOM dependencies.
  */
 
-export const prefix = "tdk";
+export const prefix = "todoroki";
 
 /** Join class names, ignoring empty values. */
 export function classNames(...values) {
