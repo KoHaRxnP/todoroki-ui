@@ -1,0 +1,21 @@
+{
+  "name": "@todoroki/react-native",
+  "version": "0.1.0",
+  "description": "React Native components for Todoroki UI.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.73"
+  },
+  "dependencies": {
+    "@todoroki/core": "workspace:*"
+  },
+  "files": [
+    "src"
+  ]
+}
