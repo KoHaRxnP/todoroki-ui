@@ -1,0 +1,17 @@
+{
+  "name": "@todoroki/geastack",
+  "version": "0.1.0",
+  "description": "GeaStack components for Todoroki UI.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "dependencies": {
+    "@todoroki/core": "workspace:*"
+  },
+  "files": [
+    "src"
+  ]
+}
