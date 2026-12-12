@@ -1,0 +1,23 @@
+{
+  "name": "@todoroki/core",
+  "version": "0.1.0",
+  "description": "Framework-agnostic foundations for Todoroki UI.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./tokens.css": "./src/tokens.css"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "build": "node --check src/index.js",
+    "test": "node --test"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ]
+}
