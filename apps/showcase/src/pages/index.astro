@@ -1,0 +1,51 @@
+---
+import "../../../../packages/core/src/tokens.css";
+const packages = ["core", "react", "react-native", "vue", "geastack", "geajs"];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Todoroki UI — a personal design system and component collection." />
+    <title>Todoroki UI — Design, with intent.</title>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">A PERSONAL DESIGN SYSTEM</p>
+      <h1>Todoroki UI<span>.</span></h1>
+      <p class="lead">A coherent visual language, expressed through components.</p>
+      <section class="preview">
+        <div>
+          <p class="eyebrow">COMPONENT PREVIEW</p>
+          <h2>Start with intention.</h2>
+          <p>Foundations first. Frameworks when you need them.</p>
+          <button type="button">Explore the system <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="orb" aria-hidden="true"></div>
+      </section>
+      <section>
+        <p class="eyebrow">THE ECOSYSTEM</p>
+        <h2>One foundation. Many surfaces.</h2>
+        <ul>{packages.map((name) => <li><code>@todoroki/{name}</code></li>)}</ul>
+      </section>
+    </main>
+  </body>
+</html>
+<style>
+  :global(*) { box-sizing: border-box; }
+  :global(body) { margin: 0; background: #101114; color: #f3f0eb; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+  main { width: min(1080px, calc(100% - 48px)); margin: 0 auto; padding: 12vh 0; }
+  .eyebrow { color: #a6a29c; font: 11px/1.5 ui-monospace, monospace; letter-spacing: .18em; }
+  h1 { margin: 22px 0; font-size: clamp(64px, 12vw, 144px); line-height: .9; letter-spacing: -.085em; }
+  h1 span { color: #ff6848; }
+  .lead { color: #b8b5b0; font-size: clamp(18px, 2vw, 24px); }
+  .preview { position: relative; overflow: hidden; display: flex; align-items: center; min-height: 340px; margin: 100px 0; padding: 48px; border: 1px solid #34353a; border-radius: 20px; background: #191a1f; }
+  .preview h2, section h2 { font-size: clamp(28px, 4vw, 44px); letter-spacing: -.05em; }
+  .preview p:not(.eyebrow) { color: #b8b5b0; }
+  button { margin-top: 22px; padding: 13px 18px; border: 0; border-radius: 8px; background: #ff6848; color: #171311; font: inherit; font-weight: 650; }
+  .orb { position: absolute; width: 280px; height: 280px; right: 8%; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ffb08e, #ff6848 38%, #812d2a 72%, transparent 73%); filter: drop-shadow(0 0 70px #ff684855); }
+  ul { display: flex; flex-wrap: wrap; gap: 12px; padding: 0; list-style: none; }
+  li { padding: 12px 16px; border: 1px solid #34353a; border-radius: 8px; color: #d8d4ce; }
+  @media (max-width: 650px) { .preview { padding: 28px; } .orb { opacity: .2; right: -90px; } }
+</style>
