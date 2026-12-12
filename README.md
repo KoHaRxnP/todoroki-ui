@@ -2,18 +2,18 @@
 
 A personal design system and component collection by KoHaRxnP.
 
-Todoroki UI is organized as a pnpm workspace. Framework adapters live in independent packages, while framework-agnostic foundations are kept in `@todoroki/core`.
+Todoroki UI is organized as a pnpm workspace. Framework adapters live in independent packages, while framework-agnostic foundations are kept in `@todoroki-ui/core`.
 
 ## Packages
 
 | Package | Purpose |
 | --- | --- |
-| `@todoroki/core` | Framework-independent tokens, utilities, and shared contracts |
-| `@todoroki/react` | React components |
-| `@todoroki/react-native` | React Native components |
-| `@todoroki/vue` | Vue components |
-| `@todoroki/geastack` | GeaStack components |
-| `@todoroki/geajs` | GeaJS components |
+| `@todoroki-ui/core` | Framework-independent tokens, utilities, and shared contracts |
+| `@todoroki-ui/react` | React components |
+| `@todoroki-ui/react-native` | React Native components |
+| `@todoroki-ui/vue` | Vue components |
+| `@todoroki-ui/geastack` | GeaStack components |
+| `@todoroki-ui/geajs` | GeaJS components |
 
 ## Showcase
 

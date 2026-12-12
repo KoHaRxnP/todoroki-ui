@@ -1,5 +1,5 @@
 {
-  "name": "@todoroki/core",
+  "name": "@todoroki-ui/core",
   "version": "0.1.0",
   "description": "Framework-agnostic foundations for Todoroki UI.",
   "license": "MIT",

@@ -1,5 +1,5 @@
 {
-  "name": "@todoroki/react",
+  "name": "@todoroki-ui/react",
   "version": "0.1.0",
   "description": "React components for Todoroki UI.",
   "license": "MIT",

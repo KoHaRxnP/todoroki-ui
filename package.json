@@ -7,7 +7,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "dev": "pnpm --filter @todoroki/showcase dev",
+    "dev": "pnpm --filter @todoroki-ui/showcase dev",
     "build": "pnpm -r --if-present build",
     "test": "pnpm -r --if-present test",
     "check": "pnpm -r --if-present check"

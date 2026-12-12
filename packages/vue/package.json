@@ -1,5 +1,5 @@
 {
-  "name": "@todoroki/vue",
+  "name": "@todoroki-ui/vue",
   "version": "0.1.0",
   "description": "Vue components for Todoroki UI.",
   "license": "MIT",
