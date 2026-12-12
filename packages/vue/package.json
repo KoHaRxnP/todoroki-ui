@@ -1,0 +1,20 @@
+{
+  "name": "@todoroki/vue",
+  "version": "0.1.0",
+  "description": "Vue components for Todoroki UI.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "dependencies": {
+    "@todoroki/core": "workspace:*"
+  },
+  "files": [
+    "src"
+  ]
+}
