@@ -13,7 +13,7 @@
     "react-native": ">=0.73"
   },
   "dependencies": {
-    "@todoroki/core": "workspace:*"
+    "@todoroki-ui/core": "workspace:*"
   },
   "files": [
     "src"

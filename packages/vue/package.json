@@ -12,7 +12,7 @@
     "vue": "^3.4.0"
   },
   "dependencies": {
-    "@todoroki/core": "workspace:*"
+    "@todoroki-ui/core": "workspace:*"
   },
   "files": [
     "src"

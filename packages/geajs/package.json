@@ -9,7 +9,7 @@
     ".": "./src/index.js"
   },
   "dependencies": {
-    "@todoroki/core": "workspace:*"
+    "@todoroki-ui/core": "workspace:*"
   },
   "files": [
     "src"
