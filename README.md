@@ -21,7 +21,7 @@ The Astro showcase lives in `apps/showcase`.
 
 ## Development
 
-Requirements: Node.js 22+ and pnpm 10+.
+Requirements: Node.js 22+ and pnpm 12+.
 
 ```sh
 pnpm install
