@@ -6,23 +6,25 @@ import { resolve } from 'path';
 export default defineConfig({
   plugins: [
     react(),
-    dts({ include: ['src'], insertTypesEntry: true }),
+    dts({
+      include: ['src'],
+      insertTypesEntry: true,
+      tsconfigPath: resolve(import.meta.dirname, 'tsconfig.json'),
+    }),
   ],
   build: {
     lib: {
       entry: resolve(import.meta.dirname, 'src/index.ts'),
-      name: 'TodorokiUI',
-      fileName: 'todoroki-ui',
+      formats: ['es'],
+      fileName: 'index',
     },
-    rollupOptions: {
-      external: ['react', 'react-dom', 'react/jsx-runtime'],
-      output: {
-        globals: {
-          react: 'React',
-          'react-dom': 'ReactDOM',
-          'react/jsx-runtime': 'jsxRuntime',
-        },
-      },
+    rolldownOptions: {
+      external: [
+        'react',
+        'react-dom',
+        'react/jsx-runtime',
+        /^@todoroki-ui\//,
+      ],
     },
   },
 });
