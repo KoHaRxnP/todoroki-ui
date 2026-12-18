@@ -1,5 +1,7 @@
 ---
-import "../../../../packages/core/src/tokens.css";
+import '../styles/global.css';
+import { Card, CardBlock } from '@todoroki-ui/react';
+
 const packages = ["core", "react", "react-native", "vue", "geastack", "geajs"];
 ---
 <!doctype html>
@@ -23,6 +25,33 @@ const packages = ["core", "react", "react-native", "vue", "geastack", "geajs"];
           <button type="button">Explore the system <span aria-hidden="true">↗</span></button>
         </div>
         <div class="orb" aria-hidden="true"></div>
+      </section>
+      <section class="showcase">
+        <p class="eyebrow">SHOWCASE — CARD & CARDBLOCK</p>
+        <h2>Composable surfaces.</h2>
+        
+        <div class="showcase-stage">
+          <CardBlock columns={3}>
+            <Card>
+              <h3>Card Title</h3>
+              <p>Built with @todoroki-ui/react components.</p>
+            </Card>
+            <Card>
+              <button type="button">Action</button>
+            </Card>
+            <Card>
+              <h3>Card Design</h3>
+              <p>The four corners will be neatly rounded.</p>
+            </Card>
+            <Card>
+              <h3>Column</h3>
+              <p>It's okay if there are multiple columns.</p>
+            </Card>
+            <Card>
+              <p>By the way, this page is based on Astro, but the Island feature is awesome!</p>
+            </Card>
+          </CardBlock>
+        </div>
       </section>
       <section>
         <p class="eyebrow">THE ECOSYSTEM</p>
@@ -48,4 +77,16 @@ const packages = ["core", "react", "react-native", "vue", "geastack", "geajs"];
   ul { display: flex; flex-wrap: wrap; gap: 12px; padding: 0; list-style: none; }
   li { padding: 12px 16px; border: 1px solid #34353a; border-radius: 8px; color: #d8d4ce; }
   @media (max-width: 650px) { .preview { padding: 28px; } .orb { opacity: .2; right: -90px; } }
+  .showcase { margin: 100px 0; }
+  .showcase-stage {
+    display: grid;
+    place-items: center;
+    min-height: 280px;
+    padding: 48px;
+    border: 1px solid #34353a;
+    border-radius: 20px;
+    background-color: #141519;
+    background-image: radial-gradient(#2a2b30 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
 </style>

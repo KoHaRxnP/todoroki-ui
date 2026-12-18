@@ -1,16 +1,6 @@
-:root {
-  color-scheme: light dark;
-  --todoroki-font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
-  --todoroki-font-mono: "IBM Plex Mono", ui-monospace, monospace;
-  --todoroki-radius-sm: 0.375rem;
-  --todoroki-radius-md: 0.75rem;
-  --todoroki-radius-lg: 1.125rem;
-  --todoroki-space-1: 0.25rem;
-  --todoroki-space-2: 0.5rem;
-  --todoroki-space-3: 0.75rem;
-  --todoroki-space-4: 1rem;
-  --todoroki-space-6: 1.5rem;
-  --todoroki-space-8: 2rem;
-  --todoroki-duration-fast: 120ms;
-  --todoroki-duration-normal: 200ms;
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #020d1b; /* #031730も悩ましい */
+  --color-secondary: #B6B9FF;
 }
