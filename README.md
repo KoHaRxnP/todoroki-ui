@@ -37,3 +37,6 @@ Packages are not TypeScript-only. Runtime implementation is authored in JavaScri
 ## Status
 
 Early scaffold. APIs and visual foundations are expected to evolve.
+
+## License
+MIT
