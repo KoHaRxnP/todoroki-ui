@@ -1,8 +1,7 @@
-import { cardClassName } from '@todoroki-ui/core/recipes';
+import { cardClassName, CardRecipeOptions } from '@todoroki-ui/core/recipes';
 import React from 'react';
 
-type CardProps = {
-  className?: string;
+type CardProps = CardRecipeOptions & {
   children: React.ReactNode;
 };
 

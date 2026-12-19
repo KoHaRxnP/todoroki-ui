@@ -1,12 +1,9 @@
-import React from 'react';
-import { cardBlockClassName } from '@todoroki-ui/core/recipes';
+import { cardBlockClassName, CardBlockRecipeOptions } from '@todoroki-ui/core/recipes';
+import { ElementsOf } from '../../types/element';
+import { Card } from './Card';
 
-type CardBlockProps = {
-  columns?: 1 | 2 | 3 | 4 | 'auto';
-  className?: string;
-  children:
-    | React.ReactElement<React.JSX.IntrinsicElements['li']>
-    | React.ReactElement<React.JSX.IntrinsicElements['li']>[];
+type CardBlockProps = CardBlockRecipeOptions & {
+  children: ElementsOf<typeof Card>
 };
 
 export const CardBlock = ({
