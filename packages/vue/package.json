@@ -19,8 +19,7 @@
     "vue": "^3.5.48"
   },
   "dependencies": {
-    "@todoroki-ui/core": "workspace:*",
-    "clsx": "^2.1.1"
+    "@todoroki-ui/core": "workspace:*"
   },
   "files": [
     "dist"

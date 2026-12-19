@@ -250,9 +250,6 @@ importers:
       '@todoroki-ui/core':
         specifier: workspace:*
         version: link:../core
-      clsx:
-        specifier: ^2.1.1
-        version: 2.1.1
     devDependencies:
       '@geajs/vite-plugin':
         specifier: ^1.5.0
@@ -275,9 +272,6 @@ importers:
       '@todoroki-ui/core':
         specifier: workspace:*
         version: link:../core
-      clsx:
-        specifier: ^2.1.1
-        version: 2.1.1
     devDependencies:
       typescript:
         specifier: ^6.0.3
@@ -294,16 +288,13 @@ importers:
       '@todoroki-ui/core':
         specifier: workspace:*
         version: link:../core
-      '@types/react':
-        specifier: ^19.3.4
-        version: 19.3.4
-      clsx:
-        specifier: ^2.1.1
-        version: 2.1.1
       react:
         specifier: '>=18'
         version: 19.3.1
     devDependencies:
+      '@types/react':
+        specifier: ^19.3.4
+        version: 19.3.4
       '@vitejs/plugin-react':
         specifier: ^6.3.1
         version: 6.3.1(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
@@ -322,9 +313,6 @@ importers:
       '@todoroki-ui/core':
         specifier: workspace:*
         version: link:../core
-      clsx:
-        specifier: ^2.1.1
-        version: 2.1.1
       react:
         specifier: '>=18'
         version: 19.3.1
@@ -356,9 +344,6 @@ importers:
       '@todoroki-ui/core':
         specifier: workspace:*
         version: link:../core
-      clsx:
-        specifier: ^2.1.1
-        version: 2.1.1
       vue:
         specifier: ^3.5.48
         version: 3.5.48(typescript@6.0.3)

@@ -19,8 +19,7 @@
     "@geajs/core": "^1.5.1"
   },
   "dependencies": {
-    "@todoroki-ui/core": "workspace:*",
-    "clsx": "^2.1.1"
+    "@todoroki-ui/core": "workspace:*"
   },
   "files": [
     "dist"

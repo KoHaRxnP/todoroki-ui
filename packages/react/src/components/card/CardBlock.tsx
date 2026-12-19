@@ -1,5 +1,5 @@
 import React from 'react';
-import { clsx } from 'clsx';
+import { cn } from '@todoroki-ui/core';
 
 type CardBlockProps = {
   columns?: 1 | 2 | 3 | 4 | 'auto';
@@ -14,7 +14,7 @@ const columnClasses = {
 
   1: 'grid-cols-1 *:first:rounded-t-xl *:last:rounded-b-xl',
 
-  2: clsx(
+  2: cn(
     'grid-cols-1 sm:grid-cols-2',
     'max-sm:*:first:rounded-t-xl max-sm:*:last:rounded-b-xl',
     'sm:*:first:rounded-tl-xl',
@@ -23,7 +23,7 @@ const columnClasses = {
     'sm:*:last:rounded-br-xl sm:*:nth-[2n]:nth-last-[-n+2]:rounded-br-xl',
   ),
 
-  3: clsx(
+  3: cn(
     'grid-cols-1 sm:grid-cols-2 lg:grid-cols-3',
     'max-sm:*:first:rounded-t-xl max-sm:*:last:rounded-b-xl',
     'sm:max-lg:*:first:rounded-tl-xl',
@@ -36,7 +36,7 @@ const columnClasses = {
     'lg:*:last:rounded-br-xl lg:*:nth-[3n]:nth-last-[-n+3]:rounded-br-xl',
   ),
 
-  4: clsx(
+  4: cn(
     'grid-cols-1 sm:grid-cols-2 lg:grid-cols-4',
     'max-sm:*:first:rounded-t-xl max-sm:*:last:rounded-b-xl',
     'sm:max-lg:*:first:rounded-tl-xl',
@@ -57,7 +57,7 @@ export const CardBlock = ({
 }: CardBlockProps) => {
   return (
     <ul
-      className={clsx(
+      className={cn(
         'grid gap-2 list-none p-0 m-0',
         columnClasses[columns],
         className,
