@@ -12,9 +12,13 @@ export default defineConfig({
   ],
   build: {
     lib: {
-      entry: resolve(import.meta.dirname, 'src/index.ts'),
+      entry: {
+        index: resolve(import.meta.dirname, 'src/index.ts'),
+        'recipes/index': resolve(import.meta.dirname, 'src/recipes/index.ts'),
+        'utils/index': resolve(import.meta.dirname, 'src/utils/index.ts'),
+      },
       formats: ['es'],
-      fileName: 'index',
+      fileName: (_format, entryName) => `${entryName}.js`,
     },
   },
 });
