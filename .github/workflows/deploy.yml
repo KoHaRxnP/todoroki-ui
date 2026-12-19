@@ -38,8 +38,8 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Build showcase
-        run: pnpm --filter @todoroki-ui/showcase build
+      - name: Build each package and showcase
+        run: pnpm build
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
