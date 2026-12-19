@@ -1,4 +1,4 @@
-import { cn } from '@todoroki-ui/core';
+import { cardClassName } from '@todoroki-ui/core/recipes';
 import React from 'react';
 
 type CardProps = {
@@ -9,7 +9,7 @@ type CardProps = {
 export const Card = ({ className = '', children }: CardProps) => {
   return (
     <li
-      className={cn("border border-secondary bg-primary p-5 shadow-xs transition hover:shadow-md", className)}
+      className={cardClassName({ className })}
     >
       {children}
     </li>
