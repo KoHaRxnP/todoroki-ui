@@ -19,7 +19,7 @@
     "clsx": "^2.1.1"
   },
   "files": [
-    "src"
+    "dist"
   ],
   "devDependencies": {
     "@geajs/vite-plugin": "^1.5.0",

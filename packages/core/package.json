@@ -11,7 +11,7 @@
     "./tokens.css": "./src/tokens.css"
   },
   "files": [
-    "src"
+    "dist"
   ],
   "scripts": {
     "build": "vite build",

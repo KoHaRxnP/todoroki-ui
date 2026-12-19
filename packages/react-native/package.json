@@ -20,11 +20,14 @@
     "clsx": "^2.1.1"
   },
   "files": [
-    "src"
+    "dist"
   ],
   "devDependencies": {
+    "@react-native/typescript-config": "^0.89.1",
+    "@types/react": "^19.3.4",
     "typescript": "^6.0.3",
     "vite": "^8.4.4",
-    "vite-plugin-dts": "^5.1.2"
+    "vite-plugin-dts": "^5.1.2",
+    "vitest": "^5.1.2"
   }
 }

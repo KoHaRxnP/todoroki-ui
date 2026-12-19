@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "jsxImportSource": "@geajs/core"
+  },
+  "include": [
+    "src",
+    "../../node_modules/.pnpm/@geajs+vite-plugin@1.5.0_supports-color@8.1.1_vite@8.4.4_@types+node@26.6.12_jiti@2.7.0_terser@5.51.4_yaml@2.9.1_/node_modules/@geajs/vite-plugin/gea-env.d.ts"
+  ]
+}

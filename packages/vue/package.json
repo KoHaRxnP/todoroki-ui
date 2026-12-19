@@ -19,7 +19,7 @@
     "clsx": "^2.1.1"
   },
   "files": [
-    "src"
+    "dist"
   ],
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.1.2",
