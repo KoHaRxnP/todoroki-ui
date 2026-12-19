@@ -30,10 +30,6 @@ pnpm build
 pnpm test
 ```
 
-## Language support
-
-Packages are not TypeScript-only. Runtime implementation is authored in JavaScript by default, with declaration files added where useful so TypeScript consumers receive types without requiring TypeScript at runtime.
-
 ## Status
 
 Early scaffold. APIs and visual foundations are expected to evolve.
