@@ -19,6 +19,7 @@
     "@geajs/core": "^1.5.1"
   },
   "dependencies": {
+    "@geastack-community/typing": "^0.1.0",
     "@todoroki-ui/core": "workspace:*"
   },
   "files": [

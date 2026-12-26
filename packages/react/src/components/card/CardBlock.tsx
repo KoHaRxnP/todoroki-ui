@@ -13,6 +13,7 @@ export const CardBlock = ({
 }: CardBlockProps) => {
   return (
     <ul
+      role='card-block'
       className={cardBlockClassName({ className, columns })}
     >
       {children}

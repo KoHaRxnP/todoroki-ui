@@ -8,6 +8,7 @@ type CardProps = CardRecipeOptions & {
 export const Card = ({ className = '', children }: CardProps) => {
   return (
     <li
+      role='card'
       className={cardClassName({ className })}
     >
       {children}

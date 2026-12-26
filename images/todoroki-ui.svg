@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 -6 128 128" role="img" aria-label="Todoroki UI" xmlns:c2pa="http://c2pa.org/manifest">
+<g transform="translate(64 64) rotate(-45) translate(-1 0)">
+<path fill="#9293fe" d="M14 -7L-68 0L14 7Z"/>
+<path fill="#b6b9ff" d="M8 -22L-46 -17L12 -12ZM8 22L-46 17L12 12Z"/>
+<path transform="translate(22 0) rotate(45)" fill="#9293fe" d="M0 -25Q2 -2 25 0Q2 2 0 25Q-2 2 -25 0Q-2 -2 0 -25Z"/>
+<g fill="none" stroke-linecap="round" transform="translate(7 0)">
+<path stroke="#9293fe" stroke-width="6" d="M42 -25Q52 -16 56 -7M42 25Q52 16 56 7"/>
+<path stroke="#b6b9ff" stroke-width="4.5" d="M48 -38Q66 -22 70 -4M48 38Q66 22 70 4"/>
+</g>
+</g>
+</svg>

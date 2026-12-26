@@ -17,3 +17,4 @@ minimumReleaseAgeExclude:
   - '@vue/server-renderer@3.5.48'
   - '@vue/shared@3.5.48'
   - vue@3.5.48
+  - '@geastack-community/typing@0.1.0'

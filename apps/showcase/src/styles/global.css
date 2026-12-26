@@ -1,5 +1,4 @@
-@import "tailwindcss";
-
 @import "../../../../packages/core/styles/tokens.css";
 
+@source "../../../../packages/core/src/";
 @source "../../../../packages/react/src/";

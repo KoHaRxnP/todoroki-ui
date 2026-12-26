@@ -2,5 +2,7 @@
 
 @theme {
   --color-primary: #020d1b; /* #031730も悩ましい */
-  --color-secondary: #B6B9FF;
+  --color-primary-subsidy: #07274d;
+  --color-secondary: #b6b9ff;
+  --color-secondary-subsidy: #9293fe;
 }

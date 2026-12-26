@@ -247,6 +247,9 @@ importers:
       '@geajs/core':
         specifier: ^1.5.1
         version: 1.5.1
+      '@geastack-community/typing':
+        specifier: ^0.1.0
+        version: 0.1.0(@geajs/core@1.5.1)
       '@todoroki-ui/core':
         specifier: workspace:*
         version: link:../core
@@ -650,6 +653,11 @@ packages:
     resolution: {integrity: sha512-z50ZKFkAhrALtO+IJJBzwWG+Cj6ugBrKnYfO7n6Xpbb7hj8ydtJ2y/NXW5i03AGcskG0/FUWe4P1zzSxWt4/wg==}
     peerDependencies:
       vite: ^8.0.0
+
+  '@geastack-community/typing@0.1.0':
+    resolution: {integrity: sha512-ptNTGAtyiDIrTlXVPwHkJVJ2qfvBiyZx1b7FE7jSgp3KPRHvg4I6wkQs2pcSTGsOj49RThZGZ0Oq67sFCqdzcg==}
+    peerDependencies:
+      '@geajs/core': ^1.5.1
 
   '@geastack/compiler@1.0.101':
     resolution: {integrity: sha512-K7OXyH3b68snfjivYTvYgsozOZoLOJsx66Fq7MpcCqBbEVstapFzA/1b51sjE7n1fRpWeksT72Ef1S84F1r7uQ==}
@@ -3363,6 +3371,10 @@ snapshots:
       vite: 8.4.4(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
+
+  '@geastack-community/typing@0.1.0(@geajs/core@1.5.1)':
+    dependencies:
+      '@geajs/core': 1.5.1
 
   '@geastack/compiler@1.0.101(@geastack/geatsc-plugin-gea@0.1.45)':
     dependencies:
